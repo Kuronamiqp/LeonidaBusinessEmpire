@@ -39,4 +39,4 @@
 
 Исходники, инструкции по сборке и лицензии находятся в приложенном архиве LeonidaBusinessEmpire-v0.5.4-prealpha.zip. Автоматические архивы GitHub Source code не содержат плагин.
 
-Проект Kuronamiqp при участии ChatGPT. ViceHook SDK — Ethan Aldrich. Идентификаторы и сигнатуры функций взяты из адаптации [GTA VI NativeDB](https://github.com/modpapi/scripthook-vi) для ViceHook ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Благодарности Leonida Voices и Kerosene. Неофициальный проект, не связан с Rockstar Games или Take-Two.
+Проект Kuronamiqp при участии Меня и моего свободного времени :DD. ViceHook SDK — Ethan Aldrich. Идентификаторы и сигнатуры функций взяты из адаптации [GTA VI NativeDB](https://github.com/modpapi/scripthook-vi) для ViceHook ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Благодарности Leonida Voices и Kerosene. Неофициальный проект, не связан с Rockstar Games или Take-Two.
