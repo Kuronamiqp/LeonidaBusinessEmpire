@@ -40,3 +40,21 @@
 Исходники, инструкции по сборке и лицензии находятся в приложенном архиве LeonidaBusinessEmpire-v0.5.4-prealpha.zip. Автоматические архивы GitHub Source code не содержат плагин.
 
 Проект Kuronamiqp при участии Меня и моего свободного времени :DD. ViceHook SDK — Ethan Aldrich. Идентификаторы и сигнатуры функций взяты из адаптации [GTA VI NativeDB](https://github.com/modpapi/scripthook-vi) для ViceHook ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Благодарности Leonida Voices и Kerosene. Неофициальный проект, не связан с Rockstar Games или Take-Two.
+
+
+## 🖥️ Тестовая конфигурация / Testing Environment
+
+Игровые тесты WashLab проводились на **Vodka-RDNA (AMD)** со следующей конфигурацией.
+
+| Компонент | Характеристики |
+| --- | --- |
+| Процессор | AMD Ryzen 7 5800X3D · 8 ядер, 16 потоков |
+| Видеокарта | AMD Radeon RX 9060 XT 16 ГБ |
+| Оперативная память | 32 ГБ DDR4 |
+| Материнская плата | ASRock B550M Pro4 |
+| Разрешение | 1920 × 1080 |
+| Платформа | Vodka-RDNA (AMD) |
+| Загрузчик модов | ViceHook |
+| Версия игры | 1.0.2.1 |
+
+> Мод находится на стадии пре-альфы. Стабильность на других конфигурациях не гарантируется. Если заметите ошибку, укажите характеристики ПК в [Issues](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/issues).
