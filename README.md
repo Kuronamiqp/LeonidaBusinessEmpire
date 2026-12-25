@@ -1,3 +1,5 @@
+![VentureLab banner](./venturelab-banner.png)
+
 # VentureLab
 
 **Your business. Your decisions. Your profit.**
