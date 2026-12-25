@@ -6,6 +6,8 @@ Business and economy expansion mod for GTA VI, formerly known as Leonida Busines
 
 [English](#english) · [Русский](#русский) · [Releases / Релизы](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/releases) · [Issues / Ошибки](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/issues)
 
+**💬 [Join the official VentureLab Discord / Наш официальный Discord](https://discord.gg/T8VmaFeTEM)**
+
 > **Latest public build / Последняя публичная сборка:** [WashLab v0.5.5 Pre-alpha](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/releases/tag/v0.5.5-prealpha)
 > 
 > **VentureLab v1.0** — in development / в разработке.
