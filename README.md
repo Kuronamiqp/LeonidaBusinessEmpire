@@ -4,11 +4,11 @@
 
 Business and economy expansion mod for GTA VI, formerly known as Leonida Business Empire / WashLab.
 
-[English](#english) · [Русский](#русский) · [Releases / Релизы](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/releases) · [Issues / Ошибки](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/issues)
+[English](#english) · [Русский](#русский) · [Releases / Релизы](https://github.com/Kuronamiqp/VentureLab/releases) · [Issues / Ошибки](https://github.com/Kuronamiqp/VentureLab/issues)
 
 **💬 [Join the official VentureLab Discord / Наш официальный Discord](https://discord.gg/T8VmaFeTEM)**
 
-> **Latest public build / Последняя публичная сборка:** [WashLab v0.5.5 Pre-alpha](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/releases/tag/v0.5.5-prealpha)
+> **Latest public build / Последняя публичная сборка:** [WashLab v0.5.5 Pre-alpha](https://github.com/Kuronamiqp/VentureLab/releases/tag/v0.5.5-prealpha)
 > 
 > **VentureLab v1.0** — in development / в разработке.
 
@@ -40,13 +40,13 @@ Plans may change as development continues.
 Requirements: Windows x64, single player, game build 1.0.2.1 and ViceHook.
 
 1. Close the game and back up your game save, `WashLab.state` and `WashLab.state.cash`.
-2. Download `WashLab-v0.5.5.asi` from the [release assets](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/releases/tag/v0.5.5-prealpha).
+2. Download `WashLab-v0.5.5.asi` from the [release assets](https://github.com/Kuronamiqp/VentureLab/releases/tag/v0.5.5-prealpha).
 3. Remove older WashLab or LeonidaBusiness ASI files and put only the new ASI in `mods` beside `ViceHook.dll`. Preserve the state files.
 4. Launch the game and press **F1** for the menu. **F1 → L** switches language. **Page Down** shows the distance to the wash (−596, 1886, 3).
 5. On foot, press **E** at the cabinet to the right of the entrance to buy the wash, then **E** at the left terminal to hire. Both actions are free in this pre-alpha.
 6. Press **Page Up** near the wash to start orders. **End** pauses the mod. Resume with **F1** and restart orders. **G** washes your own car near the attendant between orders.
 
-**Controls:** F1 → Right opens finance settings. Press J twice within five seconds near the till with F1 open to collect cash. See the [v0.5.5 release notes](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/releases/tag/v0.5.5-prealpha) for further details.
+**Controls:** F1 → Right opens finance settings. Press J twice within five seconds near the till with F1 open to collect cash. See the [v0.5.5 release notes](https://github.com/Kuronamiqp/VentureLab/releases/tag/v0.5.5-prealpha) for further details.
 
 **Testing:** start in No cars mode. A crash was reported in v0.5.0 with customer vehicles enabled, and its cause remains unconfirmed. Eight automated test suites passed for v0.5.5, but in-game verification was pending at publication.
 
@@ -78,13 +78,13 @@ VentureLab расширяет возможности ведения бизнес
 Требования: Windows x64, одиночная игра версии 1.0.2.1 и ViceHook.
 
 1. Закройте игру и создайте резервные копии сохранения, `WashLab.state` и `WashLab.state.cash`.
-2. Скачайте `WashLab-v0.5.5.asi` из раздела [Assets релиза](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/releases/tag/v0.5.5-prealpha).
+2. Скачайте `WashLab-v0.5.5.asi` из раздела [Assets релиза](https://github.com/Kuronamiqp/VentureLab/releases/tag/v0.5.5-prealpha).
 3. Уберите старые ASI WashLab и LeonidaBusiness. Поместите только новый ASI в папку `mods` рядом с `ViceHook.dll`. Сохраните файлы прогресса.
 4. Запустите игру и откройте меню через **F1**. **F1 → L** переключает язык. **Page Down** показывает расстояние до мойки (−596, 1886, 3).
 5. Пешком нажмите **E** у шкафа справа от ворот для покупки и **E** у терминала слева для найма. В этой пре-альфе оба действия бесплатны.
 6. Нажмите **Page Up** у мойки для запуска заказов. **End** ставит мод на паузу. Возобновите работу через **F1** и снова включите заказы. **G** моет вашу машину рядом с мойщиком между заказами.
 
-**Управление:** F1 → вправо открывает настройки финансов. Для вывода средств подойдите к кассе, откройте F1 и дважды нажмите J в течение пяти секунд. Подробнее в [релизе v0.5.5](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/releases/tag/v0.5.5-prealpha).
+**Управление:** F1 → вправо открывает настройки финансов. Для вывода средств подойдите к кассе, откройте F1 и дважды нажмите J в течение пяти секунд. Подробнее в [релизе v0.5.5](https://github.com/Kuronamiqp/VentureLab/releases/tag/v0.5.5-prealpha).
 
 **Тестирование:** начните с режима «Без машин». В v0.5.0 наблюдался вылет с включёнными машинами клиентов. Причина пока не подтверждена. В v0.5.5 пройдены восемь наборов автоматических тестов, но на момент публикации проверка в игре ещё предстояла.
 
@@ -105,7 +105,7 @@ Earlier builds / Предыдущие сборки:
 
 Stability may vary. / Стабильность на других конфигурациях может отличаться.
 
-Report bugs in [Issues](https://github.com/Kuronamiqp/LeonidaBusinessEmpire/issues) with your mod version, PC specs, mode and steps to reproduce. / Указывайте версию мода, характеристики ПК, режим и шаги для воспроизведения ошибки.
+Report bugs in [Issues](https://github.com/Kuronamiqp/VentureLab/issues) with your mod version, PC specs, mode and steps to reproduce. / Указывайте версию мода, характеристики ПК, режим и шаги для воспроизведения ошибки.
 
 ## Sources & credits / Исходники и благодарности
 
