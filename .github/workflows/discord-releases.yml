@@ -1,0 +1,74 @@
+name: VentureLab Discord releases
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Send release notification to Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
+          from urllib.parse import urlsplit
+
+          webhook = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
+          parsed = urlsplit(webhook)
+          if parsed.scheme != "https" or parsed.hostname != "discord.com" or not parsed.path.startswith("/api/webhooks/"):
+              sys.exit("Configure the DISCORD_WEBHOOK_URL repository secret.")
+
+          with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as file:
+              event = json.load(file)
+
+          embed = {"color": 0x3FC8A3, "footer": {"text": "VentureLab • GitHub Releases"}}
+          if os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch":
+              embed.update(title="VentureLab | Connection test",
+                           description="Discord integration is connected. / Интеграция Discord подключена.")
+          else:
+              release = event["release"]
+              tag = release["tag_name"]
+              url = release["html_url"]
+              label = "Pre-release / Тестовая версия" if release.get("prerelease") else "New release / Новый релиз"
+              notes = (release.get("body") or "See GitHub for details. / Подробности на GitHub.").strip()
+              if len(notes) > 3500:
+                  notes = notes[:3500] + "…\n\n[Full release notes / Все изменения](" + url + ")"
+              assets = sorted(release.get("assets", []), key=lambda a: not a["name"].lower().endswith(".asi"))
+              links = []
+              for asset in assets:
+                  name = asset["name"].replace("[", "(").replace("]", ")")
+                  link = "[" + name + "](" + asset["browser_download_url"] + ")"
+                  if len("\n".join(links + [link])) > 950:
+                      break
+                  links.append(link)
+              links.append("[All files / Все файлы](" + url + ")")
+              downloads = "\n".join(links)
+              if len(downloads) > 1024:
+                  downloads = "[All files / Все файлы](" + url + ")"
+              embed.update(title=("VentureLab | " + tag)[:256], url=url,
+                           description=notes, timestamp=release.get("published_at"),
+                           fields=[{"name": "📦 Version / Версия", "value": (tag + " — " + label)[:1024]},
+                                   {"name": "📥 Downloads / Скачать", "value": downloads}])
+              if release.get("prerelease"):
+                  embed["color"] = 0xF5A623
+          payload = {"embeds": [embed], "allowed_mentions": {"parse": []}}
+          request = Request(webhook, data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+                            headers={"Content-Type": "application/json", "User-Agent": "VentureLabReleaseNotifier/1.0"}, method="POST")
+          try:
+              with urlopen(request, timeout=30) as response:
+                  print("Discord accepted notification (HTTP %s)." % response.status)
+          except HTTPError as error:
+              sys.exit("Discord rejected the notification (HTTP %s)." % error.code)
+          except URLError:
+              sys.exit("Failed to connect to Discord.")
+          PY
